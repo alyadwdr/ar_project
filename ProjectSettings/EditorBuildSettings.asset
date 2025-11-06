@@ -11,10 +11,10 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/ARMarkerlessScene.unity
     guid: edd7597cacd23ab4aabf67c7632e033a
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/ARMarker.unity
     guid: f862c11085b7fa34fba9f8d3196c0ff9
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/BasicFaceFilter.unity
     guid: 79a3613255e018446856f24eddf93eec
   m_configObjects:
